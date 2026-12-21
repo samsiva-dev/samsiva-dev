@@ -10,7 +10,7 @@
   <a href="https://sambasivareddy.in/rss.xml"><img src="https://img.shields.io/badge/RSS-Subscribe-FFA500?style=flat-square&logo=rss&logoColor=white" alt="RSS"/></a>
 </p>
 
-I'm a Database Engineer at **Teradata** (Hyderabad, India), working on **PostgreSQL internals** and **distributed database systems** — the query planner, executor and storage engine. I care about query optimization and distributed systems, I build PostgreSQL extensions in **C**, developer tools in **Go** and **Rust**, and I write about what I find in the PostgreSQL source.
+I'm a Database Engineer at **Teradata** (Hyderabad, India), working on **PostgreSQL internals** and **distributed database systems** — the query planner, executor and storage engine. I build PostgreSQL extensions in **C**, developer tools in **Go** and **Rust**, and write about what I find in the PostgreSQL source.
 
 > *"The internals are where the interesting problems live."*
 
@@ -35,7 +35,7 @@ I'm a Database Engineer at **Teradata** (Hyderabad, India), working on **Postgre
 | [**PG Radar**](https://github.com/samsiva-dev/PG-Radar) · [live](https://pg-radar-beta.vercel.app/) | One dashboard for the PostgreSQL community: pgsql-hackers & pgsql-committers threads, recent commits, CommitFest patches and Planet PostgreSQL. | Next.js · React |
 | [**db_backup_utility**](https://github.com/samsiva-dev/db_backup_utility) | CLI to back up and restore databases and automate backup jobs. | Go · Cobra |
 
-**Also:** [Multi-Domain Support Triage Agent](https://github.com/samsiva-dev/hackerrank-orchestrate-may26) (HackerRank Orchestrate hackathon — Python, Claude API, RAG) · [Error Cemetery](https://github.com/samsiva-dev/error-cemetery) (bury fixed errors, dig them up when they return — Go, SQLite) · [all projects →](https://sambasivareddy.in/projects)
+**Also:** [**Backend Papers Lab**](https://github.com/samsiva-dev/backend-papers-lab) (seven classic distributed-systems papers, rebuilt as small Rust labs) · [Multi-Domain Support Triage Agent](https://github.com/samsiva-dev/hackerrank-orchestrate-may26) (HackerRank Orchestrate hackathon — Python, Claude API, RAG) · [Error Cemetery](https://github.com/samsiva-dev/error-cemetery) (bury fixed errors, dig them up when they return — Go, SQLite) · [all projects →](https://sambasivareddy.in/projects)
 
 ---
 
@@ -58,7 +58,7 @@ Deep dives into the PostgreSQL source, verified against a running cluster — pl
 ### 🌱 Right now
 
 - 🏢 Settling in at Teradata — PostgreSQL internals & distributed database systems
-- 🦀 Learning Rust for high-performance tooling, and going deeper into distributed systems
+- 🦀 Building seven distributed-systems labs in Rust, from The Tail at Scale to Spanner
 - 📝 Writing PostgreSQL source-code walkthroughs (next stop: the planner)
 
 <sub>More on my [/now](https://sambasivareddy.in/now) page.</sub>
