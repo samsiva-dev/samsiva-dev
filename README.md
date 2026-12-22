@@ -47,14 +47,14 @@ I'm an AI Engineer (Database & PostgreSQL Internals) at **Teradata** in Hyderaba
 
 ### ✍️ Latest writing
 
-Deep dives into the PostgreSQL source, verified against a running cluster — plus the full 9-module [**PostgreSQL Internals series**](https://sambasivareddy.in/blog/series/postgresql-internals).
+Notes from reading the PostgreSQL source, plus databases, systems, Rust and the occasional personal piece — including the 9-part [**PostgreSQL Internals**](https://sambasivareddy.in/blog/series/postgresql-internals) and 6-part **Reading PostgreSQL** series.
 
 <!-- BLOG-POST-LIST:START -->
+- [YearlyLog: 2026](https://sambasivareddy.in/blog/yearlylog-2026) <sub>· Nov 2026</sub>
+- [Reading PostgreSQL: MVCC Internals, from Snapshots to HeapTupleSatisfiesMVCC](https://sambasivareddy.in/blog/reading-postgresql-mvcc-internals-from-snapshots-to-heaptuplesatisfiesmvcc) <sub>· Oct 2026</sub>
 - [WAL - How PostgreSQL remembers everything it was about to do](https://sambasivareddy.in/blog/wal-how-postgresql-remembers-everything-it-was-about-to-do) <sub>· Oct 2026</sub>
+- [Au Revoir Zoho ❤️](https://sambasivareddy.in/blog/au-revoir-zoho) <sub>· Aug 2026</sub>
 - [The Anatomy of Query Structure](https://sambasivareddy.in/blog/the-anatomy-of-query-structue) <sub>· Aug 2026</sub>
-- [Vacuum - PostgreSQL way of clearing it's Debt](https://sambasivareddy.in/blog/vacuum-postgresql-way-of-clearing-its-debt) <sub>· Aug 2026</sub>
-- [PostgreSQL Table Statistics: When, Where, and How They're Calculated](https://sambasivareddy.in/blog/postgresql-table-statistics-when-where-and-how-theyre-calculated) <sub>· Jun 2026</sub>
-- [TableAmRoutine - your way of integrating a custom storage engine into PostgreSQL](https://sambasivareddy.in/blog/tableamroutine-your-way-of-integrating-a-custom-storage-engine-into-postgresql) <sub>· Jun 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://sambasivareddy.in/blog)
