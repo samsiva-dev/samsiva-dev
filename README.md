@@ -10,7 +10,7 @@
   <a href="https://sambasivareddy.in/rss.xml"><img src="https://img.shields.io/badge/RSS-Subscribe-FFA500?style=flat-square&logo=rss&logoColor=white" alt="RSS"/></a>
 </p>
 
-I'm a Database Engineer at **Teradata** (Hyderabad, India), working on **PostgreSQL internals** and **distributed database systems** — the query planner, executor and storage engine. I build PostgreSQL extensions in **C**, developer tools in **Go** and **Rust**, and write about what I find in the PostgreSQL source.
+I'm an AI Engineer (Database & PostgreSQL Internals) at **Teradata** in Hyderabad, India, working on **PostgreSQL internals** and **distributed database systems** — the query planner, executor and storage engine. Before that I spent over three years at **Zoho** on the core of a distributed PostgreSQL, where I built cross-shard statistics aggregation and cut p99 insert latency by 8x. I build PostgreSQL extensions in **C**, developer tools in **Go** and **Rust**, and write about what I find in the PostgreSQL source.
 
 > *"The internals are where the interesting problems live."*
 
@@ -18,9 +18,15 @@ I'm a Database Engineer at **Teradata** (Hyderabad, India), working on **Postgre
 
 ### ⚙️ Where I've worked
 
-**Teradata** · *Sep 2026 – present*
+**Teradata** · *AI Engineer (Database & PostgreSQL Internals), Sep 2026 – present* · Hyderabad, India
 
-**Zoho Corporation** · *Member Technical Staff, Jun 2023 – Sep 2026* (Project Trainee, Jan – May 2023)
+**Zoho Corporation** · *Member Technical Staff, Jun 2023 – Sep 2026* (Project Trainee, Jan – May 2023) · Chennai, India
+
+---
+
+### 🌍 Open source
+
+**PostgreSQL core · ANALYZE sampling hook** — a patch adding an extension hook into `ANALYZE`'s sample-row acquisition path, so plugins can supply custom sampling strategies for statistics collection. Under community review, target PostgreSQL 20. [CommitFest patch 6939 →](https://commitfest.postgresql.org/patch/6939/)
 
 ---
 
@@ -57,9 +63,9 @@ Deep dives into the PostgreSQL source, verified against a running cluster — pl
 
 ### 🌱 Right now
 
-- 🏢 Settling in at Teradata — PostgreSQL internals & distributed database systems
-- 🦀 Building seven distributed-systems labs in Rust, from The Tail at Scale to Spanner
-- 📝 Writing PostgreSQL source-code walkthroughs (next stop: the planner)
+- 🏢 At Teradata — PostgreSQL internals & distributed database systems
+- 🦀 [**Backend Papers Lab**](https://github.com/samsiva-dev/backend-papers-lab): seven distributed-systems papers rebuilt as small Rust labs, Dec 2026 – Feb 2027. First up, *The Tail at Scale* — a fan-out simulator showing how a 1% slow-leaf rate becomes a 63% slow-root rate at fan-out 100, and how returning at 95% completeness cuts p95 latency from 210 ms to 5 ms. Next: Lamport Clocks and Raft.
+- 📝 Writing PostgreSQL source-code walkthroughs and Backend Papers Lab notes as each lab lands
 
 <sub>More on my [/now](https://sambasivareddy.in/now) page.</sub>
 
